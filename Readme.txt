@@ -1,0 +1,1 @@
+um projeto feito para ler valores de uma planilha e transformar em dados para poder apresentar
